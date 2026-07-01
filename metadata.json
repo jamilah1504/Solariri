@@ -1,0 +1,6 @@
+{
+  "name": "SOLARIRRI",
+  "description": "Smart Solar Irrigation & precision agriculture dashboard for chili farmers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
